@@ -1,0 +1,10 @@
+{
+  "name": "SkyLink 远程控制",
+  "short_name": "SkyLink",
+  "description": "跨公网 P2P 直连远程桌面控制（支持电脑控电脑、手机浏览器控电脑）",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090d1a",
+  "theme_color": "#090d1a",
+  "orientation": "any"
+}
